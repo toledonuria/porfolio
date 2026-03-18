@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuria Toledo | Portfolio UGC</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#faf9f6] text-zinc-800 font-sans">
+
+    <section class="min-h-screen flex flex-col justify-center items-center p-6 text-center">
+        <h1 class="text-5xl md:text-7xl font-light tracking-tighter mb-4">NURIA TOLEDO</h1>
+        <p class="text-lg uppercase tracking-widest text-zinc-500 mb-8">UGC Creator & Social Media Manager</p>
+        <div class="max-w-2xl text-zinc-600 italic">
+            "Desarrollo contenido visual auténtico, estratégico y creativo para marcas que buscan conectar con lo real."
+        </div>
+    </section>
+
+    <section class="bg-white py-20 px-6">
+        <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
+            <div>
+                <p class="text-4xl font-bold text-[#d4a373]">18,3k</p>
+                <p class="uppercase text-sm tracking-widest">Seguidores en IG</p>
+            </div>
+            <div>
+                <p class="text-4xl font-bold text-[#d4a373]">1.2M</p>
+                <p class="uppercase text-sm tracking-widest">Interacciones</p>
+            </div>
+            <div>
+                <p class="text-4xl font-bold text-[#d4a373]">74,2%</p>
+                <p class="uppercase text-sm tracking-widest">Mujeres</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-6 max-w-5xl mx-auto text-center">
+        <h2 class="text-2xl font-bold mb-10">Marcas que confían en mí</h2>
+        <div class="flex flex-wrap justify-center gap-6 text-zinc-500 font-medium uppercase tracking-wider">
+            <span>Pantene Arg</span> • <span>L'Oréal Paris</span> • <span>Dove Arg</span> • <span>Karseell</span>
+        </div>
+        <div class="mt-16 p-6 border border-zinc-200 rounded-lg">
+            <p class="text-amber-800 font-bold">Embajadora Tiktokeando Misiones 2026</p>
+            <p class="text-zinc-500 text-sm">Personaje del Año Misionero 2025</p>
+        </div>
+    </section>
+
+    <footer class="py-20 text-center bg-zinc-100">
+        <h2 class="text-3xl mb-8">¿Trabajamos juntos?</h2>
+        <a href="mailto:TOLEDONURIA401@GMAIL.COM" class="bg-zinc-800 text-white px-8 py-3 rounded-full hover:bg-zinc-700 transition">Contactar por Email</a>
+        <div class="mt-10 text-zinc-500">
+            <p>@nuria.toledo</p>
+            <p class="text-xs mt-4">SAN VICENTE</p>
+        </div>
+    </footer>
+
+</body>
+</html>
